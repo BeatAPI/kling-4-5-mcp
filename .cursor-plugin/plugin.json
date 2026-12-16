@@ -1,13 +1,13 @@
 {
-  "name": "kling-5-mcp",
-  "description": "BeatAPI MCP server for Kling 5 (live kling-v4) in Cursor, Claude, Windsurf, and any MCP client.",
-  "version": "1.2.0",
+  "name": "kling-4-5-mcp",
+  "description": "Official BeatAPI MCP server for Kling 4.5 Preview (kling-v4.5-preview) in Cursor, Claude, Windsurf, and any MCP client.",
+  "version": "2.0.0",
   "author": {
     "name": "BeatAPI",
     "url": "https://beatapi.io"
   },
-  "homepage": "https://beatapi.io/kling-v4-api",
-  "repository": "https://github.com/BeatAPI/kling-5-mcp",
+  "homepage": "https://beatapi.io/kling-4.5-api",
+  "repository": "https://github.com/BeatAPI/kling-4-5-mcp",
   "license": "MIT",
   "categories": [
     "AI",

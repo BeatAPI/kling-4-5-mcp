@@ -1,7 +1,7 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { MODEL_ENDPOINT, resolveApiKey, resolveBaseUrl } from './config.js';
+import { MODEL_ENDPOINT, SERVER_VERSION, resolveApiKey, resolveBaseUrl } from './config.js';
 
 export interface BeatApiTask {
   id: string;
@@ -58,13 +58,18 @@ export class BeatApiClient {
     return key;
   }
 
-  private async requestJson<T>(method: 'GET' | 'POST', endpoint: string, body?: unknown, headers?: Record<string, string>): Promise<T> {
+  private async requestJson<T>(
+    method: 'GET' | 'POST',
+    endpoint: string,
+    body?: unknown,
+    headers?: Record<string, string>,
+  ): Promise<T> {
     const key = this.requireKey();
     const res = await fetch(`${this.baseUrl}${endpoint}`, {
       method,
       headers: {
         Authorization: `Bearer ${key}`,
-        'User-Agent': 'beatapi-mcp/1.0.0',
+        'User-Agent': `beatapi-kling-4-5-mcp/${SERVER_VERSION}`,
         ...(body !== undefined ? { 'Content-Type': 'application/json' } : {}),
         ...headers,
       },
@@ -96,18 +101,21 @@ export class BeatApiClient {
   }
 
   async getTask(taskId: string): Promise<BeatApiTask> {
-    const res = await this.requestJson<{ data: BeatApiTask }>('GET', `/v1/tasks/${encodeURIComponent(taskId.trim())}`);
+    const res = await this.requestJson<{ data: BeatApiTask }>(
+      'GET',
+      `/v1/tasks/${encodeURIComponent(taskId.trim())}`,
+    );
     return res.data;
   }
 
-  async pollUntilDone(taskId: string, timeoutSeconds = 600): Promise<BeatApiTask> {
+  async pollUntilDone(taskId: string, timeoutSeconds = 900): Promise<BeatApiTask> {
     const deadline = Date.now() + Math.max(15, Math.min(1800, timeoutSeconds)) * 1000;
     let latest = await this.getTask(taskId);
     while (latest.status !== 'succeeded' && latest.status !== 'failed' && latest.status !== 'canceled') {
       if (Date.now() >= deadline) {
         return { ...latest, poll_timed_out: true };
       }
-      const waitSec = Math.max(1, Number(latest.poll_after_seconds) || 6);
+      const waitSec = Math.max(1, Number(latest.poll_after_seconds) || 8);
       await new Promise((r) => setTimeout(r, waitSec * 1000));
       latest = await this.getTask(taskId);
     }
@@ -120,7 +128,11 @@ export class BeatApiClient {
     const ext = path.extname(resolved).toLowerCase();
     const spec = MIME_BY_EXT[ext];
     if (!spec) {
-      throw new BeatApiError(`Unsupported extension "${ext}". Allowed: ${Object.keys(MIME_BY_EXT).join(', ')}`, 400, 'unsupported_file_type');
+      throw new BeatApiError(
+        `Unsupported extension "${ext}". Allowed: ${Object.keys(MIME_BY_EXT).join(', ')}`,
+        400,
+        'unsupported_file_type',
+      );
     }
     const bytes = await fs.readFile(resolved);
     if (bytes.byteLength === 0 || bytes.byteLength > spec.maxBytes) {
@@ -132,7 +144,7 @@ export class BeatApiClient {
         Authorization: `Bearer ${key}`,
         'Content-Type': spec.mime,
         'Content-Length': String(bytes.byteLength),
-        'User-Agent': 'beatapi-mcp/1.0.0',
+        'User-Agent': `beatapi-kling-4-5-mcp/${SERVER_VERSION}`,
       },
       body: bytes,
     });

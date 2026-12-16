@@ -13,8 +13,8 @@ startCommand:
       model:
         type: string
         title: BeatAPI Model ID
-        description: Live BeatAPI model ID (defaults to kling-v4)
-        default: kling-v4
+        description: Live BeatAPI model ID (defaults to kling-v4.5-preview)
+        default: kling-v4.5-preview
   commandFunction: |-
     (config) => ({
       command: "node",

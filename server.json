@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.BeatAPI/kling-5-mcp",
-  "title": "Kling 5 & v4 Video MCP — BeatAPI",
-  "description": "Kling 5 MCP on BeatAPI: live Kling v4 & Flash (3-30s 1080p, 10 keyframes, native audio).",
-  "websiteUrl": "https://beatapi.io/kling-v4-api",
+  "name": "io.github.BeatAPI/kling-4-5-mcp",
+  "title": "Kling 4.5 Preview Video MCP — BeatAPI",
+  "description": "Live Kling 4.5 Preview MCP on BeatAPI: 4–45s 1080p video, synced stereo audio, first & last frames, 480p Draft Mode.",
+  "websiteUrl": "https://beatapi.io/kling-4.5-api",
   "icons": [
     {
       "src": "https://beatapi.io/logo-light.png",
@@ -17,15 +17,15 @@
     }
   ],
   "repository": {
-    "url": "https://github.com/BeatAPI/kling-5-mcp",
+    "url": "https://github.com/BeatAPI/kling-4-5-mcp",
     "source": "github"
   },
-  "version": "1.2.1",
+  "version": "2.0.0",
   "packages": [
     {
       "registryType": "npm",
-      "identifier": "@beatapi/kling-5-mcp",
-      "version": "1.2.0",
+      "identifier": "@beatapi/kling-4-5-mcp",
+      "version": "2.0.0",
       "transport": {
         "type": "stdio"
       },
@@ -38,7 +38,7 @@
         },
         {
           "name": "BEATAPI_MODEL",
-          "description": "Optional model ID override (defaults to kling-v4)",
+          "description": "Optional model ID override (defaults to kling-v4.5-preview)",
           "isRequired": false,
           "isSecret": false
         }

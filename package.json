@@ -1,11 +1,11 @@
 {
-  "name": "@beatapi/kling-5-mcp",
-  "version": "1.2.0",
-  "description": "BeatAPI MCP server for Kling 5: Kling 5 watchlist integration running today on BeatAPI live Kling v4 & v4 Flash (3–30s 1080p video, up to 10 keyframes, native audio).",
+  "name": "@beatapi/kling-4-5-mcp",
+  "version": "2.0.0",
+  "description": "Official BeatAPI MCP server for Kling 4.5 Preview (kling-v4.5-preview): 4–45s 1080p video, synced stereo audio, first & last frames, and 480p Draft Mode to 1080p Final workflow.",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "kling-5-mcp": "dist/index.js"
+    "kling-4-5-mcp": "dist/index.js"
   },
   "files": [
     "dist",
@@ -21,22 +21,21 @@
     "prepare": "npm run build"
   },
   "keywords": [
-    "kling-5",
-    "kling-5-0",
-    "kling-5-api",
-    "kling-v4",
-    "kling-4",
+    "kling-4-5",
+    "kling-4-5-preview",
+    "kling-v4-5",
+    "kling-4-5-api",
+    "kling-4-5-mcp",
     "kling-ai",
     "kling-api",
+    "kling-v4",
     "ai-video",
     "ai-video-generation",
     "ai-video-generator",
     "text-to-video",
     "image-to-video",
-    "reference-to-video",
     "video-api",
     "beatapi",
-    "kling-5-mcp",
     "mcp",
     "mcp-server",
     "mcp-tools",
@@ -44,13 +43,13 @@
   ],
   "author": "BeatAPI <support@beatapi.io>",
   "license": "MIT",
-  "homepage": "https://beatapi.io/kling-v4-api",
+  "homepage": "https://beatapi.io/kling-4.5-api",
   "repository": {
     "type": "git",
-    "url": "https://github.com/BeatAPI/kling-5-mcp.git"
+    "url": "https://github.com/BeatAPI/kling-4-5-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/BeatAPI/kling-5-mcp/issues"
+    "url": "https://github.com/BeatAPI/kling-4-5-mcp/issues"
   },
   "engines": {
     "node": ">=20.0.0"
@@ -67,5 +66,5 @@
   "publishConfig": {
     "access": "public"
   },
-  "mcpName": "io.github.BeatAPI/kling-5-mcp"
+  "mcpName": "io.github.BeatAPI/kling-4-5-mcp"
 }
