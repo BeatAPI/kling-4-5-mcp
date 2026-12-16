@@ -11,7 +11,7 @@
 [![MCP Compatible](https://img.shields.io/badge/MCP-1.0%20Compatible-22c55e?style=flat-square)](https://modelcontextprotocol.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
-**[Kling 4.5 Preview API Page](https://beatapi.io/kling-4.5-api) ([中文](https://beatapi.io/zh/kling-4.5-api) · [日本語](https://beatapi.io/ja/kling-4.5-api)) · [API Reference](https://docs.beatapi.io/api-reference/video-api/kling-v4-5-preview) · [What Is Kling 4.5 Preview?](https://beatapi.io/blog/what-is-kling-4-5-preview) · [API Starter Kit](https://github.com/BeatAPI/kling-4-5-api) · [ComfyUI Nodes](https://github.com/BeatAPI/kling-4-5-comfyui) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-kling-4-5)**
+**[Kling 4.5 Preview API Page](https://beatapi.io/kling-4.5-api) ([中文](https://beatapi.io/zh/kling-4.5-api) · [日本語](https://beatapi.io/ja/kling-4.5-api)) · [Prompt Gallery](https://beatapi.io/kling-4-5-prompts) ([中文](https://beatapi.io/zh/kling-4-5-prompts)) · [Awesome Prompts](https://github.com/BeatAPI/awesome-kling-4-5-prompts) · [API Reference](https://docs.beatapi.io/api-reference/video-api/kling-v4-5-preview) · [What Is Kling 4.5 Preview?](https://beatapi.io/blog/what-is-kling-4-5-preview) · [API Starter Kit](https://github.com/BeatAPI/kling-4-5-api) · [ComfyUI Nodes](https://github.com/BeatAPI/kling-4-5-comfyui) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-kling-4-5)**
 
 **[Connect to Hosted BeatAPI MCP](https://beatapi.io/mcp)** in any Streamable HTTP client with your Bearer key, or run this dedicated **Kling 4.5 Preview MCP server** locally for typed tools, two-stage Draft → Final promotion, local file uploads (`POST /v1/files`), and zero-key offline pricing/cost estimation.
 
@@ -130,6 +130,8 @@ Runs strict TypeScript compilation (`tsc`) plus an end-to-end stdio JSON-RPC int
 ## Related BeatAPI Projects & Resources
 
 - **Kling 4.5 Preview Product Page & Playground:** [beatapi.io/kling-4.5-api](https://beatapi.io/kling-4.5-api) · [中文](https://beatapi.io/zh/kling-4.5-api) · [日本語](https://beatapi.io/ja/kling-4.5-api)
+- **Kling 4.5 Prompt Gallery:** [beatapi.io/kling-4-5-prompts](https://beatapi.io/kling-4-5-prompts) · [中文画廊](https://beatapi.io/zh/kling-4-5-prompts)
+- **Awesome Kling 4.5 Prompts (GitHub):** [BeatAPI/awesome-kling-4-5-prompts](https://github.com/BeatAPI/awesome-kling-4-5-prompts)
 - **What Is Kling 4.5 Preview?:** [beatapi.io/blog/what-is-kling-4-5-preview](https://beatapi.io/blog/what-is-kling-4-5-preview)
 - **API Documentation:** [docs.beatapi.io/api-reference/video-api/kling-v4-5-preview](https://docs.beatapi.io/api-reference/video-api/kling-v4-5-preview) · [docs.beatapi.io](https://docs.beatapi.io)
 - **Python / Node.js / TypeScript / cURL Starter Kit:** [BeatAPI/kling-4-5-api](https://github.com/BeatAPI/kling-4-5-api)
