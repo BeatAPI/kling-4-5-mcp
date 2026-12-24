@@ -4,7 +4,7 @@ export const DEFAULT_BASE_URL = 'https://api.beatapi.io';
 export const DEFAULT_MODEL = 'kling-v4.5-preview';
 export const MODEL_ENDPOINT = '/v1/videos/tasks';
 export const LIVE_PAGE_URL = 'https://beatapi.io/kling-4.5-api';
-export const API_DOCS_URL = 'https://docs.beatapi.io/api-reference/video-api/kling-v4-5-preview';
+export const API_DOCS_URL = 'https://beatapi.io/docs/api-reference/video-api/kling-v4-5-preview';
 
 export const MODEL_SPECS = {
   displayName: 'Kling 4.5 Preview',
