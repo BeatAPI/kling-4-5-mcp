@@ -1,7 +1,7 @@
 {
   "name": "@beatapi/kling-4-5-mcp",
   "version": "2.0.0",
-  "description": "Official BeatAPI MCP server for Kling 4.5 Preview (kling-v4.5-preview): 4–45s 1080p video, synced stereo audio, first & last frames, and 480p Draft Mode to 1080p Final workflow.",
+  "description": "Kling 4.5 MCP server for 480p drafts, 1080p video and synchronized audio.",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
@@ -22,23 +22,12 @@
   },
   "keywords": [
     "kling-4-5",
-    "kling-4-5-preview",
-    "kling-v4-5",
     "kling-4-5-api",
-    "kling-4-5-mcp",
-    "kling-ai",
-    "kling-api",
-    "kling-v4",
-    "ai-video",
-    "ai-video-generation",
-    "ai-video-generator",
+    "kuaishou",
     "text-to-video",
     "image-to-video",
-    "video-api",
-    "beatapi",
     "mcp",
     "mcp-server",
-    "mcp-tools",
     "model-context-protocol"
   ],
   "author": "BeatAPI <support@beatapi.io>",
