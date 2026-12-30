@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.BeatAPI/kling-4-5-mcp",
-  "title": "Kling 4.5 Preview API MCP — BeatAPI",
-  "description": "Kling 4.5 Preview API MCP on BeatAPI: 4–45s 1080p video, synced stereo audio, 480p Draft Mode.",
+  "title": "Kling 4.5 API MCP Server",
+  "description": "Kling 4.5 MCP server for 480p drafts, 1080p video and synchronized audio.",
   "websiteUrl": "https://beatapi.io/kling-4.5-api",
   "icons": [
     {
@@ -38,7 +38,7 @@
         },
         {
           "name": "BEATAPI_MODEL",
-          "description": "Optional model ID override (defaults to kling-v4.5-preview)",
+          "description": "Optional model ID override",
           "isRequired": false,
           "isSecret": false
         }
