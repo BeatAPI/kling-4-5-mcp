@@ -1,5 +1,5 @@
 export const SERVER_NAME = 'beatapi-kling-4-5-mcp';
-export const SERVER_VERSION = '2.0.0';
+export const SERVER_VERSION = '2.0.1';
 export const DEFAULT_BASE_URL = 'https://api.beatapi.io';
 export const DEFAULT_MODEL = 'kling-v4.5-preview';
 export const MODEL_ENDPOINT = '/v1/videos/tasks';

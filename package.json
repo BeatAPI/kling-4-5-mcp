@@ -1,6 +1,6 @@
 {
   "name": "@beatapi/kling-4-5-mcp",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Kling 4.5 MCP server for 480p drafts, 1080p video and synchronized audio.",
   "type": "module",
   "main": "dist/index.js",

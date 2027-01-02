@@ -1,7 +1,7 @@
 {
   "name": "kling-4-5-mcp",
   "description": "Official BeatAPI MCP server for Kling 4.5 Preview (kling-v4.5-preview) in Cursor, Claude, Windsurf, and any MCP client.",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": {
     "name": "BeatAPI",
     "url": "https://beatapi.io"
